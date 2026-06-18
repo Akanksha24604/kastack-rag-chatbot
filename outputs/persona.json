@@ -1,0 +1,97 @@
+{
+  "habits": {
+    "sleep": [
+      "late sleeper / night owl",
+      "early riser",
+      "tends to oversleep",
+      "takes naps"
+    ],
+    "food_interests": [
+      "dinner",
+      "tea",
+      "meal",
+      "dessert",
+      "vegetarian",
+      "restaurant",
+      "eat",
+      "recipe",
+      "vegetable",
+      "hunger"
+    ],
+    "exercise": [
+      "goes to the gym",
+      "runner",
+      "does yoga/mindfulness",
+      "swimmer",
+      "hiker",
+      "cyclist",
+      "dancer",
+      "plays sports"
+    ],
+    "social_media_user": true,
+    "coffee_drinker": true,
+    "drinks_alcohol": true
+  },
+  "personal_facts": {
+    "relationships": [
+      "has children",
+      "mentions parents",
+      "employed with a team",
+      "has siblings",
+      "in a relationship/married",
+      "has a pet",
+      "has a close friend"
+    ],
+    "location": "California now",
+    "origin": "'m",
+    "moving_to": "Portland",
+    "is_student": true,
+    "is_employed": true,
+    "life_events": [
+      "married / engaged",
+      "expecting a child",
+      "recent relationship breakup",
+      "new job / promotion",
+      "moving / relocation",
+      "graduation"
+    ],
+    "age_group": "teenager"
+  },
+  "personality_traits": {
+    "humor": "strong sense of humor",
+    "empathy": "highly empathetic and supportive",
+    "stress_level": "shows signs of stress/anxiety",
+    "outlook": "very positive and enthusiastic",
+    "social_orientation": "ambivert",
+    "curiosity": "moderately curious",
+    "openness": "open to new experiences"
+  },
+  "communication_style": {
+    "message_length": "moderate length",
+    "avg_chars_per_message": 55.3,
+    "emoji_usage": "rarely uses emojis",
+    "tone": "enthusiastic / exclamatory",
+    "formality": "very casual / informal",
+    "asks_questions": 26523,
+    "question_ratio": 0.27
+  },
+  "hobbies_interests": [
+    "movies/TV",
+    "reading",
+    "cooking/baking",
+    "fashion",
+    "gardening",
+    "travel",
+    "gaming",
+    "art/creativity",
+    "music",
+    "photography",
+    "podcasts",
+    "volunteering"
+  ],
+  "meta": {
+    "total_messages_analyzed": 191592,
+    "user1_messages": 98079,
+    "avg_message_length": 55.3
+  }
+}
